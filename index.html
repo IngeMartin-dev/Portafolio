@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio profesional de Martín Elías Oviedo Romero — Estudiante de 11° en Cartagena, Colombia, apasionado por la programación y el desarrollo de software." />
+  <meta name="author" content="Martín Elías Oviedo Romero" />
+  <meta name="keywords" content="Martín Oviedo, portafolio, desarrollador, programador, Cartagena, Colombia, Java, Python, Spring Boot, Angular" />
+  <title>Martín Oviedo | Portafolio Profesional</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ============== HEADER / NAV ============== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav__logo">
+        <span class="nav__logo-bracket">&lt;</span>
+        <span class="nav__logo-text">Martín</span>
+        <span class="nav__logo-dot">.</span>
+        <span class="nav__logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#inicio" class="nav__link active">Inicio</a></li>
+        <li><a href="#acerca" class="nav__link">Acerca</a></li>
+        <li><a href="#habilidades" class="nav__link">Habilidades</a></li>
+        <li><a href="#proyectos" class="nav__link">Proyectos</a></li>
+        <li><a href="#contacto" class="nav__link">Contacto</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============== INICIO / HERO ============== -->
+    <section class="hero" id="inicio">
+      <div class="hero__container container">
+        <div class="hero__content">
+          <button class="hero__avatar-button" id="avatar-button" type="button" aria-label="Cambiar foto de perfil">
+            <img class="hero__avatar-photo" id="avatar-photo" src="assets/yo.jpg" alt="Foto de perfil de Martín" />
+          </button>
+          <p class="hero__greeting">Hola, soy</p>
+          <h1 class="hero__name">Martín Elías Oviedo Romero</h1>
+          <h2 class="hero__role">
+            <span class="hero__role-prefix">&gt;</span>
+            <span class="hero__role-text" id="hero-role">Desarrollador en formación</span>
+            <span class="hero__cursor">|</span>
+          </h2>
+          <p class="hero__description">
+            Estudiante de 11° en Cartagena, Colombia. Apasionado por la tecnología, la programación y el desarrollo de software. Mi objetivo es convertirme en <strong>Ingeniero de Sistemas</strong> y crear aplicaciones que ayuden a las personas.
+          </p>
+          <div class="hero__buttons">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn--ghost">Contactarme</a>
+          </div>
+          <ul class="hero__socials" aria-label="Redes sociales">
+            <li>
+              <a href="https://github.com/IngeMartin-dev" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hero__social">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1-.02-1.96-3.2.69-3.88-1.54-3.88-1.54-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.62 1.58.23 2.75.11 3.04.73.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.41-5.26 5.69.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56C20.21 21.39 23.5 17.07 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/martin-elias-oviedo-romero-942495380" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hero__social">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.34 18.34H5.67V9.99h2.67v8.35zm-1.34-9.5a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1zm11.34 9.5h-2.66v-4.06c0-.97-.02-2.21-1.35-2.21-1.35 0-1.56 1.05-1.56 2.14v4.13H10.1V9.99h2.55v1.14h.04c.36-.68 1.23-1.4 2.54-1.4 2.72 0 3.22 1.79 3.22 4.12v4.49z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:oviedoromeromartinelias@gmail.com" aria-label="Email" class="hero__social">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__blob"></div>
+          <div class="hero__card">
+            <div class="hero__card-header">
+              <span class="hero__card-dot hero__card-dot--red"></span>
+              <span class="hero__card-dot hero__card-dot--yellow"></span>
+              <span class="hero__card-dot hero__card-dot--green"></span>
+              <span class="hero__card-file">martin.py</span>
+            </div>
+            <pre class="hero__card-code"><code><span class="code-key">class</span> <span class="code-class">Developer</span>:
+    <span class="code-key">def</span> <span class="code-fn">__init__</span>(self):
+        self.name = <span class="code-str">"Martín Oviedo"</span>
+        self.age = <span class="code-num">16</span>
+        self.city = <span class="code-str">"Cartagena, CO"</span>
+        self.role = <span class="code-str">"Student Dev"</span>
+
+    <span class="code-key">def</span> <span class="code-fn">skills</span>(self):
+        <span class="code-key">return</span> [
+            <span class="code-str">"Python"</span>, <span class="code-str">"Java"</span>,
+            <span class="code-str">"JavaScript"</span>, <span class="code-str">"SQL"</span>
+        ]
+
+    <span class="code-key">def</span> <span class="code-fn">goal</span>(self):
+        <span class="code-key">return</span> <span class="code-str">"Systems Engineer"</span>
+
+dev = <span class="code-class">Developer</span>()
+<span class="code-fn">print</span>(dev.goal())</code></pre>
+          </div>
+        </div>
+      </div>
+      <a href="#acerca" class="hero__scroll" aria-label="Ir a la siguiente sección">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============== ACERCA DE MÍ ============== -->
+    <section class="section" id="acerca">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">01 — Conóceme</span>
+          <h2 class="section__title">Acerca de mí</h2>
+          <p class="section__subtitle">Un poco sobre quién soy y hacia dónde voy</p>
+        </header>
+
+        <div class="about">
+          <div class="about__text">
+            <p>
+              Soy <strong>Martín Elías Oviedo Romero</strong>, estudiante de <strong>11° grado</strong> en Cartagena de Indias, Colombia. Tengo 15 años y me apasiona todo lo relacionado con la tecnología, la programación y el desarrollo de software.
+            </p>
+            <p>
+              Me gusta aprender nuevas herramientas, crear proyectos útiles y resolver problemas mediante el uso de la informática. Constantemente desarrollo proyectos personales que me permiten fortalecer mis conocimientos en <strong>programación, diseño de aplicaciones y desarrollo web</strong>.
+            </p>
+            <p>
+              Mi meta es convertirme en <strong>Ingeniero de Sistemas</strong>, especializado en desarrollo de software, inteligencia artificial y aplicaciones web, y crear soluciones que ayuden tanto a las personas como a las instituciones educativas.
+            </p>
+          </div>
+
+          <aside class="about__card">
+            <h3 class="about__card-title">Datos rápidos</h3>
+            <ul class="about__list">
+              <li><span>Nombre</span><strong>Martín Oviedo</strong></li>
+              <li><span>Edad</span><strong>16 años</strong></li>
+              <li><span>Ciudad</span><strong>Cartagena, CO</strong></li>
+              <li><span>Curso</span><strong>11°</strong></li>
+              <li><span>Idiomas</span><strong>Español · Inglés</strong></li>
+              <li><span>Modalidad</span><strong>Estudiante / Dev</strong></li>
+            </ul>
+            <h3 class="about__card-title">Fortalezas</h3>
+            <ul class="about__tags" aria-label="Fortalezas personales">
+              <li>Aprendizaje rápido</li>
+              <li>Resolución de problemas</li>
+              <li>Pensamiento lógico</li>
+              <li>Curiosidad tecnológica</li>
+              <li>Trabajo independiente</li>
+              <li>Investigación</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== HABILIDADES ============== -->
+    <section class="section section--alt" id="habilidades">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">02 — Stack técnico</span>
+          <h2 class="section__title">Habilidades</h2>
+          <p class="section__subtitle">Tecnologías, herramientas y mi nivel actual</p>
+        </header>
+
+        <div class="skills">
+          <div class="skills__group">
+            <h3 class="skills__group-title">Lenguajes</h3>
+            <ul class="skills__list" data-skills>
+              <li class="skill" data-skill="100" data-color="html">
+                <div class="skill__head">
+                  <span class="skill__name">HTML</span>
+                  <span class="skill__value">100%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="100" data-color="css">
+                <div class="skill__head">
+                  <span class="skill__name">CSS</span>
+                  <span class="skill__value">100%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="100" data-color="js">
+                <div class="skill__head">
+                  <span class="skill__name">JavaScript</span>
+                  <span class="skill__value">100%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="95" data-color="python">
+                <div class="skill__head">
+                  <span class="skill__name">Python</span>
+                  <span class="skill__value">95%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="80" data-color="java">
+                <div class="skill__head">
+                  <span class="skill__name">Java</span>
+                  <span class="skill__value">80%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="70" data-color="sql">
+                <div class="skill__head">
+                  <span class="skill__name">SQL</span>
+                  <span class="skill__value">70%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="100" data-color="ts">
+                <div class="skill__head">
+                  <span class="skill__name">TypeScript</span>
+                  <span class="skill__value">100%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3 class="skills__group-title">Frameworks &amp; Bases de datos</h3>
+            <ul class="skills__list" data-skills>
+              <li class="skill" data-skill="75" data-color="spring">
+                <div class="skill__head">
+                  <span class="skill__name">Spring Boot</span>
+                  <span class="skill__value">75%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="70" data-color="angular">
+                <div class="skill__head">
+                  <span class="skill__name">Angular</span>
+                  <span class="skill__value">70%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="65" data-color="flask">
+                <div class="skill__head">
+                  <span class="skill__name">Flask</span>
+                  <span class="skill__value">65%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="60" data-color="express">
+                <div class="skill__head">
+                  <span class="skill__name">Express.js</span>
+                  <span class="skill__value">60%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="85" data-color="mysql">
+                <div class="skill__head">
+                  <span class="skill__name">MySQL</span>
+                  <span class="skill__value">85%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+              <li class="skill" data-skill="55" data-color="socket">
+                <div class="skill__head">
+                  <span class="skill__name">Socket.io</span>
+                  <span class="skill__value">55%</span>
+                </div>
+                <div class="skill__bar"><span class="skill__fill"></span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skills__group skills__group--full">
+            <h3 class="skills__group-title">Herramientas &amp; Plataformas</h3>
+            <div class="tools">
+              <span class="tool">Git</span>
+              <span class="tool">GitHub</span>
+              <span class="tool">VS Code</span>
+              <span class="tool">Spring Tool Suite</span>
+              <span class="tool">MySQL Workbench</span>
+              <span class="tool">Node.js</span>
+              <span class="tool">npm</span>
+              <span class="tool">WSL</span>
+              <span class="tool">Kali Linux</span>
+              <span class="tool">Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== PROYECTOS ============== -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">03 — Portafolio</span>
+          <h2 class="section__title">Proyectos</h2>
+          <p class="section__subtitle">Una selección de mis trabajos más recientes</p>
+        </header>
+
+        <div class="projects" id="projects-grid">
+          <article class="project" tabindex="0" data-project="notas">
+            <div class="project__visual project__visual--gradient-1">
+              <span class="project__icon" aria-hidden="true">🎓</span>
+            </div>
+            <div class="project__body">
+              <header class="project__head">
+                <h3 class="project__title">Notas Trinitario</h3>
+                <span class="project__badge">Web</span>
+              </header>
+              <p class="project__description">
+                Sistema web para administrar notas escolares con gestión de estudiantes, materias, registro de notas, cálculo automático de promedios y generación de reportes.
+              </p>
+              <ul class="project__stack" aria-label="Tecnologías">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Angular</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project__actions">
+                <button class="project__link project__link--demo" data-action="details" type="button">Ver detalles</button>
+                <a href="#" class="project__link" aria-label="Ir al repositorio">Código →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" tabindex="0" data-project="pdf">
+            <div class="project__visual project__visual--gradient-2">
+              <span class="project__icon" aria-hidden="true">📄</span>
+            </div>
+            <div class="project__body">
+              <header class="project__head">
+                <h3 class="project__title">Conversor PDF → HTML</h3>
+                <span class="project__badge">Python</span>
+              </header>
+              <p class="project__description">
+                Aplicación en Python capaz de convertir documentos PDF a HTML manteniendo gran parte de la estructura original, con OCR, extracción de imágenes y CSS generado automáticamente.
+              </p>
+              <ul class="project__stack" aria-label="Tecnologías">
+                <li>Python</li>
+                <li>OCR</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+              <div class="project__actions">
+                <button class="project__link project__link--demo" data-action="details" type="button">Ver detalles</button>
+                <a href="#" class="project__link" aria-label="Ir al repositorio">Código →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" tabindex="0" data-project="automatizador">
+            <div class="project__visual project__visual--gradient-3">
+              <span class="project__icon" aria-hidden="true">⚡</span>
+            </div>
+            <div class="project__body">
+              <header class="project__head">
+                <h3 class="project__title">Automatizador de notas</h3>
+                <span class="project__badge">Python</span>
+              </header>
+              <p class="project__description">
+                Programa en Python que llena automáticamente plataformas de notas mediante automatización del teclado, ahorrando tiempo en tareas repetitivas.
+              </p>
+              <ul class="project__stack" aria-label="Tecnologías">
+                <li>Python</li>
+                <li>Automatización</li>
+                <li>PyAutoGUI</li>
+              </ul>
+              <div class="project__actions">
+                <button class="project__link project__link--demo" data-action="details" type="button">Ver detalles</button>
+                <a href="#" class="project__link" aria-label="Ir al repositorio">Código →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" tabindex="0" data-project="techfix">
+            <div class="project__visual project__visual--gradient-4">
+              <span class="project__icon" aria-hidden="true">🛠️</span>
+            </div>
+            <div class="project__body">
+              <header class="project__head">
+                <h3 class="project__title">TechFix Cartagena</h3>
+                <span class="project__badge">Idea</span>
+              </header>
+              <p class="project__description">
+                Idea de emprendimiento enfocada en soporte técnico y reparación de computadores para hogares y pequeñas empresas en Cartagena.
+              </p>
+              <ul class="project__stack" aria-label="Tecnologías">
+                <li>Hardware</li>
+                <li>Soporte</li>
+                <li>Diagnóstico</li>
+              </ul>
+              <div class="project__actions">
+                <button class="project__link project__link--demo" data-action="details" type="button">Ver detalles</button>
+                <a href="#" class="project__link" aria-label="Ir al repositorio">Más info →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" tabindex="0" data-project="edunova">
+            <div class="project__visual project__visual--gradient-5">
+              <span class="project__icon" aria-hidden="true">🚀</span>
+            </div>
+            <div class="project__body">
+              <header class="project__head">
+                <h3 class="project__title">EduNova</h3>
+                <span class="project__badge">Educación</span>
+              </header>
+              <p class="project__description">
+                Proyecto educativo relacionado con herramientas digitales para estudiantes, con el objetivo de mejorar el aprendizaje en instituciones educativas.
+              </p>
+              <ul class="project__stack" aria-label="Tecnologías">
+                <li>Web</li>
+                <li>EdTech</li>
+                <li>UX</li>
+              </ul>
+              <div class="project__actions">
+                <button class="project__link project__link--demo" data-action="details" type="button">Ver detalles</button>
+                <a href="#" class="project__link" aria-label="Ir al repositorio">Más info →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== OBJETIVOS / EXPERIENCIA ============== -->
+    <section class="section section--alt" id="objetivos">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">04 — Visión</span>
+          <h2 class="section__title">Objetivos &amp; Experiencia</h2>
+          <p class="section__subtitle">El camino que estoy recorriendo</p>
+        </header>
+
+        <div class="goals">
+          <article class="goal">
+            <span class="goal__tag">Corto plazo</span>
+            <h3>Ahora</h3>
+            <ul>
+              <li>Aprender más JavaScript</li>
+              <li>Dominar Angular</li>
+              <li>Mejorar en Spring Boot</li>
+              <li>Publicar proyectos en GitHub</li>
+            </ul>
+          </article>
+          <article class="goal">
+            <span class="goal__tag">Mediano plazo</span>
+            <h3>Próximos años</h3>
+            <ul>
+              <li>Conseguir experiencia desarrollando aplicaciones</li>
+              <li>Crear proyectos Full Stack completos</li>
+              <li>Aprender Inteligencia Artificial</li>
+            </ul>
+          </article>
+          <article class="goal">
+            <span class="goal__tag">Largo plazo</span>
+            <h3>El futuro</h3>
+            <ul>
+              <li>Graduarme como Ingeniero de Sistemas</li>
+              <li>Trabajar como desarrollador de software</li>
+              <li>Crear mi propia empresa tecnológica</li>
+              <li>Alcanzar estabilidad económica</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="experience">
+          <h3>Experiencia &amp; Hobbies</h3>
+          <p>
+            Aunque aún soy estudiante, constantemente desarrollo proyectos personales que me permiten fortalecer mis conocimientos. Entre mis hobbies están: <em>programar</em>, <em>aprender nuevas tecnologías</em>, <em>resolver problemas informáticos</em>, <em>jugar videojuegos</em> (Roblox y Minecraft) e <em>investigar sobre IA</em>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== CONTACTO ============== -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">05 — Hablemos</span>
+          <h2 class="section__title">Contacto</h2>
+          <p class="section__subtitle">¿Tienes una idea o quieres colaborar? Escríbeme</p>
+        </header>
+
+        <div class="contact">
+          <aside class="contact__info">
+            <h3>Información</h3>
+            <ul>
+              <li>
+                <span class="contact__label">📍 Ciudad</span>
+                <span>Cartagena de Indias, Colombia</span>
+              </li>
+              <li>
+                <span class="contact__label">✉️ Email</span>
+                <a href="mailto:oviedoromeromartinelias@gmail.com">oviedoromeromartinelias@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact__label">💻 GitHub</span>
+                <a href="https://github.com/IngeMartin-dev" target="_blank" rel="noopener noreferrer">https://github.com/IngeMartin-dev</a>
+              </li>
+              <li>
+                <span class="contact__label">🔗 LinkedIn</span>
+                <a href="https://www.linkedin.com/in/martin-elias-oviedo-romero-942495380" target="_blank" rel="noopener noreferrer">linkedin.com/in/martin-elias-oviedo-romero-942495380</a>
+              </li>
+            </ul>
+          </aside>
+
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="name">Nombre <span aria-hidden="true">*</span></label>
+                <input class="form__input" type="text" id="name" name="name" required minlength="3" placeholder="Tu nombre" />
+                <span class="form__error" data-error-for="name"></span>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="email">Correo <span aria-hidden="true">*</span></label>
+                <input class="form__input" type="email" id="email" name="email" required placeholder="tu@email.com" />
+                <span class="form__error" data-error-for="email"></span>
+              </div>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="subject">Asunto <span aria-hidden="true">*</span></label>
+              <input class="form__input" type="text" id="subject" name="subject" required minlength="4" placeholder="¿Sobre qué quieres hablar?" />
+              <span class="form__error" data-error-for="subject"></span>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="message">Mensaje <span aria-hidden="true">*</span></label>
+              <textarea class="form__input form__textarea" id="message" name="message" required minlength="10" rows="6" placeholder="Cuéntame en qué te puedo ayudar..."></textarea>
+              <span class="form__error" data-error-for="message"></span>
+              <span class="form__counter" id="message-counter">0 / 500</span>
+            </div>
+            <div class="form__actions">
+              <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+              <span class="form__status" id="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <span class="nav__logo-bracket">&lt;</span>
+        <span class="footer__name">Martín Oviedo</span>
+        <span class="nav__logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> Martín Elías Oviedo Romero · Cartagena, Colombia · mucho código al fallo</p>
+      <a class="footer__top" href="#inicio" aria-label="Volver al inicio">↑</a>
+    </div>
+  </footer>
+
+  <!-- ============== MODAL DE PROYECTO ============== -->
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="document">
+      <button class="modal__close" data-close aria-label="Cerrar">×</button>
+      <span class="modal__eyebrow" id="modal-eyebrow">Proyecto</span>
+      <h3 class="modal__title" id="modal-title">—</h3>
+      <p class="modal__description" id="modal-description">—</p>
+      <ul class="modal__features" id="modal-features"></ul>
+      <ul class="modal__stack" id="modal-stack"></ul>
+    </div>
+  </div>
+
+  <!-- ============== TOAST ============== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
